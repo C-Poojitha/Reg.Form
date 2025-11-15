@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <link rel="stylesheet" href="/form.css">
+    </head>
+    <body> 
+        <form  method="post">
+        <h1>Course Registration Form</h1><br />
+        <fieldset>
+            <legend>Personal Details</legend>
+            <table>
+                <tr>
+                <td>  <label for="firstname">First Name</label></td>
+                <td><input name="fname" type="text" placeholder="Eg: Poojitha" maxlength="25" minlength="3" required><p>Enter your Name</p> </td>
+                </tr>
+            <tr>
+                <td><label for="surname" name="sname">Surname</label></td>
+                <td> <input type="text" placeholder="Eg: C" optional><p>Enter your S. Name</p></td>
+                
+            </tr>
+            <tr>
+                <td> <label for="mobnum">Mobile number</label></td>
+                <td> <input type="tel" name="mob" placeholder="+91 9567342817" required></td>
+            </tr>
+                <tr>
+                <td>  <label for="email">Email</label></td>
+                <td> <input name="email" required type="email" placeholder="poojitha@gmail.com">
+                    <p>Enter a valid Email</p>
+                    <img class="invalid" src="/assets/Wrong.PNG" alt="INVALID">
+                    <img class="valid" src="/assets/Right.PNG" alt="INVALID">
+                </td>
+            </tr>
+                <tr>
+                <td>  <label for="password">Password</label></td>
+                <td> <input name="password" required type="password" placeholder="Include atleast 1 UC,1 LC,1 Sp1,1 num"> <br /></td>
+            </tr>
+                <tr>
+                <td> <label for="confirm password">Confirm Password</label></td>
+                <td> <input type="password"> <br /></td>
+            </tr>
+                <tr>
+                <td><label for="dob">DOB</label></td>
+                <td><input name="dob" type="date" > <br /></td>
+            </tr>
+                <tr>
+                <td><label for="gender">Gender</label></td>
+                <td><input name="gender" type="radio" value="Male" /> <label> Male</label> 
+                    <input name="gender" type="radio" value="Female" /> <label> Female</label> 
+                    <input name="gender" type="radio" value="Custom" /> <label> Custom</label> <br /></td>
+            </tr>
+                <tr>
+                <td><label for="select country">Select Country</label></td>
+                <td> <select>
+                    <option value="">---Select Country---</option>
+                    <option value="India">India</option>
+                    <option value="USA">USA</option>
+                    <option value="UK">UK</option>
+                    </select> </td>
+                         </tr>
+                <tr>
+                <td><label for="pic">Uplode Picture</label></td>
+                <td> <input type="file" multiple /><br /></td>
+            </tr>
+        </table>
+        <input type="Reset" />
+        </fieldset>
+        <br/>
+        <fieldset>
+            <legend>Course Details</legend>
+
+        <table>
+            <tr>
+                <td><label>Institute Name</label></td>
+                <td><select>
+                    <option>Tap Academy</option>
+                    </select></td>
+            </tr>
+            <tr>
+                <td><label>Select Course</label></td>
+                <td><select>
+                    <option value=" ">---Select Course---</option>
+                    <option value="Java Full Stack">Java Full Stack</option>
+                    <option value="Python Full Stack">Python Full Stack</option>
+                    <option value="Data Science">Data Science</option>
+                </select></td>
+            </tr>
+            <tr>
+                <td><label>Delivery Mode</label></td>
+                <td><input name="delivery mode" type="checkbox" value="ONLINE"><label>Online</label>
+                    <input name="delivery mode" type="checkbox" value="OFFLINE"><label>Offline</label></td>
+            </tr>
+        </table>
+            <label>Comments</label><br />
+            <textarea style="resize: none" rows=4 cols=20 ></textarea><br>
+            <input type="Submit">
+        </fieldset>
+        </form>
+    </body>
+    </html>

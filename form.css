@@ -1,0 +1,116 @@
+ *{
+    background-color: black;
+    color: white;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: black;
+    display: flex;
+    justify-content: center; /* center horizontally */
+    align-items: center;     /* center vertically */
+}
+h1{
+    text-align: center;
+    border: 3px solid rgb(43, 43, 226);
+    font-size: 35px;
+    font-weight: 500;
+    width: 500px;
+    margin: 5px auto;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 2px 3px 50px rgb(27, 7, 212);
+    background: linear-gradient(rgb(29, 4, 129), rgb(23, 23, 41));
+    margin-bottom: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+form{
+    background-color: black;
+    width: 500px;
+    margin: 0px auto;
+    border-radius: 20px;
+    padding: 30px;
+}
+fieldset{
+    padding: 20px 40px;
+    border: 2px dashed rgb(32, 5, 186);
+    border-radius: 15px;
+    width: 500px;
+    background-color: rgb(17, 11, 80);
+}
+legend{
+    border: 2px solid rgb(21, 9, 181);
+    background: linear-gradient(rgb(29, 4, 129), rgb(23, 23, 41));
+    border-radius: 10px;
+    padding: 6px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: 400;
+    font-size: 15px;
+}
+table{
+    width: 100%;
+    background-color: rgb(17, 11, 80);
+}
+td{
+    padding: 10px 8px; 
+    background-color: rgb(17, 11, 80);
+}
+label{
+    font-weight: 100;
+    font-size: 15px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}
+input, textarea, select{
+    border-radius: 5px;
+    padding: 7px 20px;
+    font-size: 12px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    border-color: blue;
+}
+input{
+    border-color: blue;
+}
+input:focus, select:focus, textarea:focus{
+    background-color: rgb(12, 12, 77);
+    box-shadow: 3px 4px 20px blue;
+
+}
+input + p{
+    display: none;
+    background-color: blue;
+    width: 250px;
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    font-weight: 300;
+}
+input :focus + p{
+    display: block;
+}
+input[type="radio"]{
+    height: 13px;
+    width: 13px;
+}
+input[type="radio"]:checked{
+    height:14px;
+    width:14px; 
+}
+input[type="radio"]:checked + label{
+    font-size: 16px;
+    color: rgb(165, 57, 207);
+}
+input[type="email"]~img{
+    height: 20px;
+    display: none;
+}
+input[type="email"]:invalid~.invalid{
+    display: inline;
+}
+input[type="email"]:valid~.valid{
+    display: inline;
+}
+label{
+    margin-right: 20px;
+}
